@@ -1,1 +1,200 @@
 
+%-------------------------
+% CV - Ophelie Gagnon
+%-------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% Police
+\usepackage[default]{sourcesanspro}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Marges
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Titres des sections
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Commandes personnalisées
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------
+% DEBUT DU CV
+%-------------------------
+
+\begin{document}
+
+%----------COORDONNEES----------
+
+\begin{center}
+    \textbf{\Huge \scshape Ophélie Gagnon} \\ \vspace{5pt}
+    \href{mailto:opheliegagnon12@gmail.com}
+    {\underline{opheliegagnon12@gmail.com}}
+\end{center}
+
+%-----------FORMATION-----------
+
+\section{Formation}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Université Laval}{Québec, Québec}
+      {Maîtrise en science politique -- politique québécoise et canadienne}
+      {2026 -- présent}
+
+    \resumeSubheading
+      {Université Laval}{Québec, Québec}
+      {Baccalauréat intégré en affaires publiques et relations internationales}
+      {2023 -- 2026}
+
+    \resumeSubheading
+      {Collège d'Alma}{Alma, Québec}
+      {Diplôme d'études collégiales en sciences humaines,
+      profil interaction humaine}
+      {2021 -- 2023}
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCES PROFESSIONNELLES-----------
+
+\section{Expériences professionnelles}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Assemblée nationale du Québec}{Québec, Québec}
+      {Stagiaire Page}{2025 -- présent}
+      \resumeItemListStart
+        \resumeItem{Répondre aux demandes des députés.}
+        \resumeItem{Veiller au respect du décorum de l'Assemblée nationale.}
+        \resumeItem{Distribuer les documents des attachés politiques à leur député.}
+        \resumeItem{Projeter les amendements lors des travaux en commission.}
+        \resumeItem{Assurer la propreté et la mise en place des salles de commission.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Élections Québec}{Alma, Québec}
+      {Aide au Primo}{2022}
+      \resumeItemListStart
+        \resumeItem{Participer à la gestion de la salle de vote.}
+        \resumeItem{Assister le Primo dans la résolution de problèmes.}
+        \resumeItem{Répondre aux questions des citoyens.}
+        \resumeItem{Contrôler l'achalandage dans la salle de vote.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Boucherie P.MA}{Alma, Québec}
+      {Bouchère, caissière, charcutière et commis}{2016 -- présent}
+      \resumeItemListStart
+        \resumeItem{Assurer le service à la clientèle.}
+        \resumeItem{Effectuer la coupe personnalisée de viande.}
+        \resumeItem{Préparer et transmettre les commandes.}
+        \resumeItem{Effectuer diverses tâches liées aux activités de la boucherie.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Ville d'Alma}{Alma, Québec}
+      {Préposée à l'accueil -- élections municipales}{2021}
+      \resumeItemListStart
+        \resumeItem{Enregistrer les citoyens lors du processus de vote.}
+        \resumeItem{Vérifier l'identité des électeurs à l'aide des pièces d'identité requises.}
+        \resumeItem{Utiliser le système informatique électoral.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------ENGAGEMENTS SOCIAUX-----------
+
+\section{Activités et engagements sociaux}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Université Laval}{Québec, Québec}
+      {Membre de la Chaire de recherche sur la démocratie
+      et les institutions parlementaires}{2026 -- présent}
+
+    \resumeSubheading
+      {Cétéris Paribouffe -- Université Laval}{Québec, Québec}
+      {Bénévole au café étudiant}{2024}
+
+    \resumeSubheading
+      {École secondaire Pointe-Lévy}{Québec, Québec}
+      {Tutrice auprès de deux élèves du secondaire -- Diplôme avant la Médaille}{2025}
+
+    \resumeSubheading
+      {Université Laval}{Québec, Québec}
+      {Participation à la Simulation francophone des Nations Unies}{2025}
+
+\resumeSubHeadingListEnd
+
+%-----------COMPETENCES-----------
+
+\section{Compétences}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Domaines d'intérêt et connaissances}{: Politique,
+      droit et économie.} \\
+
+      \textbf{Langues}{: Français et anglais.}
+    }}
+\end{itemize}
+
+%-------------------------------------------
+
+\end{document}
+
+

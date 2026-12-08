@@ -1,0 +1,54 @@
+
+---
+title: "Projet de session"
+subtitle: "POL-6078 — Outils numériques en sciences sociales"
+author: "Ophélie Gagnon"
+lang: fr
+format:
+  html:
+    toc: true
+    toc-title: "Table des matières"
+    theme: cosmo
+    embed-resources: true
+editor: visual
+---
+
+# 1. Question de recherche et hypothèse
+
+## Question de recherche
+
+## Revue de la littérature
+
+## Hypothèse de recherche
+
+## Outils numériques utilisés
+
+# 2. Collecte de données
+
+## Présentation des données
+
+## Présentation des outils utilisés
+
+## Démarche de collecte
+
+# 3. Analyse et visualisation des données
+
+## Présentation des outils utilisés
+
+## Analyse des données
+
+## Visualisation des résultats
+
+# 4. Discussion
+
+## Justification des choix d'outils
+
+## Accessibilité et communauté d'utilisateurs
+
+## Compatibilité et flexibilité
+
+## Transparence et réplicabilité
+
+## Limites des outils utilisés
+
+# Bibliographie

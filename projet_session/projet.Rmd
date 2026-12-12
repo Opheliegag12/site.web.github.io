@@ -1,0 +1,297 @@
+---
+title: "Les écarts de revenu selon le genre et le statut d'immigrant au Canada"
+subtitle: "POL-6078 — Outils numériques en sciences sociales"
+author: "Ophélie Gagnon"
+date: "Décembre 2026"
+lang: fr
+output:
+  html_document:
+    theme: flatly
+    toc: true
+    toc_float:
+      collapsed: false
+      smooth_scroll: true
+    toc_depth: 3
+    number_sections: true
+    self_contained: true
+    highlight: tango
+---
+
+<style>
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #303B45;
+}
+
+p {
+  text-align: justify;
+  hyphens: auto;
+  margin-bottom: 18px;
+}
+
+h1.title {
+  color: #244B69;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.3;
+  border-bottom: none;
+}
+
+h1 {
+  color: #244B69;
+  border-bottom: 2px solid #B9D1E3;
+  padding-bottom: 10px;
+  margin-top: 40px;
+}
+
+h2 {
+  color: #356687;
+  font-size: 25px;
+  margin-top: 30px;
+}
+
+h3 {
+  color: #47677F;
+  font-size: 20px;
+  margin-top: 25px;
+}
+
+.photo-entete {
+  display: block;
+  width: 100%;
+  height: 375px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.well {
+  background-color: #EDF4F9;
+  border: none;
+  border-left: 5px solid #356687;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: none;
+}
+
+.list-group-item.active {
+  background-color: #244B69;
+  border-color: #244B69;
+}
+
+.caption {
+  font-size: 14px;
+  color: #596875;
+  text-align: center;
+  font-style: italic;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: #356687;
+}
+
+#bibliographie p {
+  text-align: left;
+  padding-left: 1.27cm;
+  text-indent: -1.27cm;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+
+</style>
+
+<img src="images/ecart_revenu.png" class="photo-entete" alt="Photo de présentation du projet">
+
+# Question de recherche et hypothèse
+
+<div class="well">
+
+**Question de recherche**
+
+Existe-t-il un écart de revenu d’emploi médian selon le genre et le statut d’immigrant au Canada ?
+
+**Hypothèse de recherche**
+
+Au Canada, les femmes immigrantes ont un revenu d’emploi médian plus faible que celui des hommes immigrants et des personnes non immigrantes.
+
+</div>
+
+## Revue de littérature
+
+Encore aujourd’hui, il existe un écart entre les hommes et les femmes au niveau du revenu. Même si des lois sur l’équité salariale tant au niveau provincial que fédéral ont été mises en place, cet écart peut se faire encore ressentir dans certains domaines. Effectivement, en 2022, les femmes nées au Canada gagnaient 9,2 % de moins que leurs homologues masculins (Drolet et Mardare Amini, 2023, p. 4). Il est alors possible de se questionner si cet écart est également observé pour les personnes immigrantes arrivant au Canada. D’où ma question : existe-t-il un écart de revenu d’emploi médian selon le genre et le statut d’immigrant au Canada? Plusieurs facteurs peuvent être des obstacles pour les personnes immigrantes, notamment la sous-utilisation du capital humain et la non-reconnaissance de leur diplôme (Reitz, 2001, p.381). De plus, le genre et les politiques d’immigration peuvent aussi être des facteurs d’inégalités économiques tels qu’il va être possible de le constater.
+
+### La sous-utilisation du capital humain
+
+Un facteur important pouvant causer cet écart dans le revenu entre les personnes immigrantes et non immigrantes est la sous-utilisation des compétences. Reitz définit cette notion ainsi : « La sous-utilisation des compétences des immigrants peut être définie comme étant la pratique d'affecter à des immigrants des postes en deçà de leur niveau de compétence, lequel est pourtant équivalent à celui des Canadiens nés au pays » (Reitz, 2001, p.383). Cette sous-utilisation peut se faire ressentir par la non-reconnaissance par les employeurs des titres et diplômes acquis à l’étranger, la dépréciation de la valeur de l’expérience acquise à l’étranger et toute autre décision négative en matière d’emploi qui favorise les travailleurs canadiens (Reitz, 2001, p.385). Ce dernier estime que les pertes annuelles de rémunération de la population active immigrante si l’on considère seulement la sous-utilisation des compétences s’élèvent à 1,6 milliard de dollars par année (Reitz, 2001, p.408). Après les analyses de l’auteur, un facteur récurrent intervient dans cette sous-utilisation, il s’agit de la difficulté à estimer l’équivalence de leur compétence et s’ils correspondent aux exigences du marché canadien (Reitz, 2001, p.409). Toutefois, d’autres facteurs comme les préjugés culturels ou raciaux peuvent aussi entrer en ligne de compte dans les décisions des employeurs (Reitz, 2001, p.410).
+
+### L'effet du genre : le double désavantage
+
+L’article de Lacroix, Gagnon et Lortie aborde la thèse du double désavantage de Shamsuddin (1998) sur l’écart salarial (Lacroix, Gagnon et Lortie, 2017, p.439). Ce double désavantage causant des inégalités économiques peut être représenté par le fait d’être une femme et d’être issue de l’immigration. Selon les résultats de Shamsuddin (1998) sur les écarts de rémunération au Canada, ce double effet négatif pour les femmes immigrantes par rapport aux hommes natifs s’élève à 71,9% (Lacroix, Gagnon et Lortie, 2017, p.439). Dans ce chiffre, l’effet attribué au genre représente 70,4% comparé à l’effet attribué à l’origine qui représente seulement 1,5%. Ces chiffres sont issus d’une décomposition statistique ainsi, ils ne peuvent être interprétés comme une différence notable de 71,9% entre les hommes natifs et les femmes immigrés. Or, cette statistique est pertinente pour montrer un obstacle de plus que les femmes immigrantes peuvent avoir comparé à leur homologue masculin. En réalité, l’écart entre les femmes immigrantes et les hommes nés au Canada s’est réduit avec le temps passant de 27,4% en 2007 à 20,9% en 2022 (Drolet et Mardare Amini, 2023, p.4).Ces données servent surtout à illustrer un portrait de la situation, car Drolet et Mardare Amini étudient les écarts salariaux horaires et non pas le revenu d'emploi annuel médian.
+Il est possible de faire un lien avec la sous-utilisation des compétences et le genre. Sur un échantillon québécois, le temps médian pour obtenir un emploi qualifié pour les hommes s’élève à 43 semaines et pour les femmes à 64 semaines (Lacroix, Gagnon et Lortie, 2017, p.446). 
+
+De plus, selon des études longitudinales menées au Québec, une distinction peut aussi s’établir sur le pays de provenance. Effectivement, des personnes immigrées provenant par exemple de l’Europe de l’Ouest et des États-Unis peuvent avoir un avantage comparé aux immigrants de régions non occidentales (Lacroix, Gagnon et Lortie, 2017, p.440). 
+
+### Les conséquences des politiques d'immigration
+
+Des inégalités économiques peuvent aussi être causées par les politiques d’immigrations. La catégorisation du statut d’immigrant avec les termes primaire et secondaire peut avoir une conséquence négative sur l’intégration économique des personnes classée secondaire. Les immigrants dits primaires sont ceux qui à titre individuel appliquent pour entrer au pays basé sur leurs compétences tandis que pour les immigrants dits secondaires leur admission dépend de l’évaluation du demandeur principal (primaire) (Elrick et Lightman, 2016, p.355). La catégorie secondaire est largement surreprésentée par des femmes (Elrick et Lightman, 2016, p.356). Cette différence dans le statut a un impact économique, car quatre ans après leur arrivée, les immigrants secondaires gagnent en moyenne 2 280$ de moins par mois que les immigrants primaires (Elrick et Lightman, 2016, p.364). 
+
+## Hypothèse de recherche
+
+À la suite à la revue de littérature, je formule l’hypothèse qu’au Canada, les femmes immigrantes ont un revenu d’emploi médian plus faible que celui des hommes immigrants et des personnes non immigrantes. 
+
+## Choix et utilité des outils
+
+En ce qui concerne le choix du sujet pour ce projet de recherche, j’avais déjà un intérêt pour tout ce qui touche l’écart salarial selon le genre. Je me suis alors demandé si cet écart est seulement notable pour les personnes natives au Canada ou si elle est aussi pour les personnes immigrantes. 
+
+Avec mon sujet en tête, j’ai commencé par utiliser LeapSpace et lui mentionner sur quoi je désire travailler. Il s’agit d’un outil d’intelligence artificielle qui propose seulement des articles scientifiques. Cet outil m’a permis de voir principalement les thèmes importants à aborder dans ma revue de littérature pour ce projet et de trouver des articles scientifiques. Toutefois, j’ai aussi ciblé certains articles que je connaissais sur le sujet. LeapSpace m’a surtout été utile dans cette recherche pour établir les grandes lignes et thèmes que je dois aborder. C’est donc un excellent outil pour faire une synthèse des connaissances. Ensuite, l’outil Sofia était ma deuxième étape. 
+
+Après avoir trouvé les articles scientifiques, Sofia m’a permis d’y avoir accès grâce à l’accès institutionnel de l’Université. Cet outil est très utile, car il est parfois compliqué de rentrer son institution lorsqu’on est dans la revue scientifique c’est pourquoi je passe toujours par Sofia pour avoir accès à mes sources. 
+
+Ensuite, afin d’organiser mes sources et de pouvoir les citer plus tard j’utilise Zotero. C’est un nouvel outil que je n’utilisais pas avant ce cours, il s’avère très utile pour organiser les sources, mettre des annotations et pour la bibliographie. Il est vrai que ce projet est plus court, mais Zotero reste une bonne habitude à avoir, peu importe le projet. Bref, ces trois outils sont pour moi indispensables pour faire une revue de littérature et ainsi trouver une question et une hypothèse sur un sujet. Selon le type de recherche produite, un autre outil qui aurait pour stocker l’hypothèse est OSF. Ce dernier permet aussi de préenregistrer une hypothèse dans un désir d'être transparent.  
+
+# Collecte de données – Statistique Canada
+
+J’ai choisi de prendre une base de données disponible avec Statistique Canada. Effectivement, cette base est issue du dernier recensement de 2021, pour plus de précision il est important de prendre en notes que ces données sur le revenu portent sur l'année 2020. Le choix s’est fait par la facilité d’accès, pour avoir déjà utilisé Statistique Canada, ce sont des bases de données complètes et fiables propulsées par le gouvernement du Canada. Ils font preuve d’une grande transparence, il est possible d’enregistrer les données et de les répliquer. 
+
+## Démarche de collecte
+
+Une fois sur le site web de Statistique Canada, j’ai recherché les variables que je voulais analyser soit le statut d’immigrant, le genre et le revenu afin de répondre à mon hypothèse. J’ai par la suite trouvé le tableau 98-10-0313-01, dont le titre est « Statut d'immigrant et période d'immigration selon le revenu et le plus haut niveau de scolarité : Canada, provinces et territoires, régions métropolitaines de recensement et agglomérations de recensement y compris les parties » (Statistique Canada, 2023). Voici ce que j’ai appliqué comme filtre ensuite dans cette base de données : Géographie (Canada), Âge (Total – Âge), Genre (Total – Genre), Éducation (Total – Plus haut certificat, diplôme ou grade) et l’ensemble de statistique du revenu. 
+Finalement, j’ai seulement opté pour le revenu total médian pour faire mes graphiques afin de les rendre plus simples. Toutefois, plusieurs variables qui ont été mises de côté auraient pu être pertinentes à analyser telles que l’impact du niveau d’éducation, l’âge ou encore le domaine d’emploi pour un projet plus long. De plus, la simplicité dans l’enregistrement d'une base de données est notable pour Statistique Canada. Il suffit de seulement appuyer sur le bouton téléchargement disponible en haut à droite du site et de choisir le format désiré pour le télécharger. Après l’avoir enregistré en csv, il était maintenant le moment de faire du R pour analyser les résultats, les nettoyer et faire des ggplots. 
+
+# Analyse et visualisation des données
+
+Avant d’entamer cette section, il est important de prendre un pas de recul avec les données qui sont avancées dans ce projet. Il est vrai qu’il va être possible de constater un écart, toutefois trop de variables qui peuvent être déterminantes et ainsi affecter à la hausse ou à la baisse le résultat peuvent être omises. Bref, cette base de données est très simpliste. Or, les données de la littérature scientifique abordée en première partie et dans l’analyse sont réelles et vérifiées par les pairs. Plusieurs facteurs comme le statut sociodémographique, la classe sociale, la profession et la parentalité pourraient faire l'objet d'une recherche plus avancée. 
+
+## Analyse et interprétation des résultats
+
+### Comparaison selon le genre et le statut d'immigrant
+
+```{r figure1, echo=FALSE, out.width="95%", fig.align="center", fig.cap="Figure 1 — Revenu d'emploi médian selon le genre et le statut d'immigrant au Canada, 2020."}
+knitr::include_graphics("images/comparaison_revenus.png")
+```
+
+Il est possible de constater un écart du revenu d’emploi médian entre les personnes immigrantes et non immigrantes. Effectivement, un montant de 2000 \$ sépare les deux groupes si l'on regarde le même genre. Ce sont les hommes non immigrants qui possèdent le revenu d’emploi médian le plus élevé s’élevant à 44 800 \$ tandis que ce sont les femmes immigrantes qui possèdent le revenu d’emploi médian le plus faible avec 31 200 \$. Il s’agit d’un écart de 13 600 \$ entre ces deux groupes.  
+
+Une piste de solution face à cet écart pourrait être la sous-utilisation des compétences des personnes immigrantes telle qu’abordée par Reitz. Toutefois, les données présentes ne sont pas assez détaillées pour permettre de vérifier cette piste.
+
+
+### Les écarts chez les personnes immigrantes
+
+
+```{r figure2, echo=FALSE, out.width="85%", fig.align="center", fig.cap="Figure 2 — Revenu d'emploi médian des personnes immigrantes selon le genre, 2020."}
+knitr::include_graphics("images/revenus_immigrants.png")
+```
+
+ Les données semblent conformes de ce qui a été avancé dans la littérature, notamment en ce qui concerne le double désavantage des femmes immigrantes. Dans la figure, il est possible de voir que les femmes ont un revenu d’emploi médian plus faible que les hommes immigrants. Le concept de double désavantage pourrait être un facteur d'explication de l’inégalité des revenus entre les hommes et les femmes. De plus, ce chiffre pourrait être expliqué par le délai plus long de l'obtention d'un emploi qualifié pour les femmes tel qu'abordé dans Lacroix, Gagnon et Lortie.  
+
+### Les écarts chez les personnes non immigrantes
+
+
+```{r figure3, echo=FALSE, out.width="85%", fig.align="center", fig.cap="Figure 3 — Revenu d'emploi médian des personnes non immigrantes selon le genre, 2020."}
+knitr::include_graphics("images/revenus_non_immigrants.png")
+```
+
+Dans cette figure, il s'agit des personnes non immigrantes. Même s'il n'y a pas le facteur de l'immigration, les femmes perçoivent quand même un revenu d'emploi médian plus bas que les hommes s'élevant à un écart de 11 600\$. Les causes qui peuvent expliquer cette distinction n'ont pas été abordées dans la revue de littérature. Toutefois,ce graphique est surtout pour montrer que l'effet genre est toujours significatif et peut mener à un écart assez important dans le revenu d'emploi médian. 
+
+### Comparaison des écarts relatifs
+
+
+```{r figure4, echo=FALSE, out.width="95%", fig.align="center", fig.cap="Figure 4 — Écart relatif de revenu d'emploi médian entre les femmes et les hommes selon le statut d'immigrant, 2020."}
+knitr::include_graphics("images/ecart_revenus4.png")
+```
+
+Cette dernière figure permet d'apporter une nuance dans les résultats obtenus jusqu'à présent. L'écart entre les personnes immigrantes et non immigrantes est respectivement de 27,10% et de 25,89%. Il s'agit d'un écart de 1,21 point pourcentage. Ce pourcentage n'est pas visible lorsque ce sont seulement les sommes qui sont montrées. Le revenu d'emploi médian des hommes immigrants étant 2000\$ de moins que celui des hommes non immigrants vient montrer aussi le point de différence entre le statut d'immigration. 
+
+### Retour sur l'hypothèse et limites
+
+Selon les résultats obtenus avec la base de données, l'hypothèse affirmant qu'au Canada, les femmes immigrantes ont un revenu d’emploi médian plus faible que celui des hommes immigrants et des personnes non immigrantes est confirmé. Par ailleurs, tel qu'il a été mentionné au début de l'analyse d'importantes limites sont présentes dans ces données et mettre de côté des facteurs qui pourraient avoir un impact sur les résultats obtenus.
+
+## Méthode pour la visualisation des données
+
+Après avoir recueilli ma base de données et l’avoir enregistrée en format csv dans l’endroit désiré, j’ai ouvert RStudio pour commencer la visualisation de données avec R. J’ai choisi RStudio, car je le trouve plus intuitif à l’utiliser surtout que je l’avais déjà utilisé dans le passé comparé à Positron. Donc, plusieurs étapes restaient à faire dont nettoyer les données avec seulement ceux qu’on désire cibler. C’est à cette étape que j’ai seulement choisi de prendre le revenu d'emploi médian pour simplifier les résultats aux maximums compte tenu de la grosseur du projet. 
+
+Ensuite, je ne savais pas bien par où commencer et je craignais de commettre une erreur donc j’ai demandé à chatgpt la marche à suivre. Il m’a conseillé de regarder si j’étais bien au bon endroit et que de vérifier que mon fichier était bien accessible dans le sous-dossier data héberger dans celui projet_session. À l’aide des commandes getwd(), setwd(), list.files() et file.exists() j’ai pu constater que je n’étais pas au bon endroit et j’ai pu choisir celui désiré. Ensuite, c’était le moment d’importer mes données téléchargées dans une base de données que j’ai nommé revenus à l’aide de la commande read.csv2(). Cela a permis par le fait même dans cette commande d’exclure les données moins pertinentes pour ce que je recherchais. Par la suite, j’ai renommé les colonnes adéquatement avec colnames() afin que celle-ci soit plus facile à comprendre. Pour le nettoyage, je n’avais jamais fait cela donc j’ai redemandé la marche à suivre à l’IA. Il m’a permis de simplifier les catégories de revenu et mettre les montants dans la base de données en valeurs numériques. Par après, j’ai créé une nouvelle base de données à partir de revenus nommée revenus_emploi pour préciser ma recherche. Effectivement, je cherche surtout le revenu total médian et non toutes les sources de revenus. 
+
+Par ailleurs, avant de faire mes graphiques j’ai utilisé la commande data.frame() afin d’assigner les variables à donnees_graphique. Par la suite, il était le moment d’utiliser ggplot2, j’ai installé le package ggplot2 et j’ai fait mes graphiques. Quelques problèmes se sont insérés dans les graphiques, notamment, le titre du graphique n’étant pas bien centré, ce dont je n’ai pas été capable de bien le corriger pour être honnête. Ensuite, pour former les graphiques, il s’agissait d’utiliser ce qui a été vu lors des datacamps. J’avais gardé mes graphiques assez simples. 
+
+La dernière étape dans cette section était d’enregistrer les graphiques dans le sous-dossier images du projet_session. J’avais enregistré en PDF d’abord, finalement IA m’a conseillé de les enregistrés en png ce que je n’avais pas pensé. Il m’a donné un code pour les enregistrer directement au bon endroit, celui-ci est disponible dans mon sous-dossier code dans analyse_revenus.R (tout comme le reste des explications qui viennent d’être dites).
+
+### Matériel de recherche et réplicabilité
+
+Afin d'assurer la transparence et la réplicabilité
+de ce projet de recherche, les données et le code utilisés
+sont disponibles ci-dessous :
+
+- [Base de données originale (CSV)](data/revenus_2021.csv)
+- [Code d'analyse et de visualisation (R)](code/analyse_revenus.R)
+- [Tableau original de Statistique Canada](https://doi.org/10.25318/9810031301-fra)
+
+# Discussion sur le choix des outils
+
+Le choix de l’ensemble des outils utilisés pendant ce projet de recherche se pose sur plusieurs raisons. D’abord, il avait l’aspect habitude, soit la connaissance d’un outil au détriment d’un autre qui jouait pour beaucoup. Ce travail m’a poussé à utiliser des outils que je n’avais jamais utilisés auparavant, notamment R Markdown pour l’écriture. Après ce travail, j’émets toujours des réticences pour cet outil, car je n’aime pas le format d’écriture. Ensuite, c’est dans un désir de transparence et de réplicabilité que j’ai choisi des outils qui le permettent. Tel qu’il a été montré à de nombreuses reprises dans le cours, ces valeurs sont importantes pour avoir une recherche crédible et légitime. 
+
+C’est pourquoi, dans les prochaines sections, les outils seront détaillés selon les grands critères du livre d’outils numériques. Voici l’ensemble des outils utilisés pour cette recherche : LeapSpace, Sofia, Zotero, Statistique Canada, RStudio (R), R Markdown, ggplot2, ChatGPT et GitHub. 
+
+
+## Accessibilité
+
+Dans l’ensemble les outils utilisés pour cette recherche sont accessibles gratuitement notamment de R, Zotero, de Statistique Canada et de GitHub. Pour les étudiants et les personnes détenant une licence institutionnelle, il est possible d’accéder à LeapSpace et à Sofia. 
+
+## Communauté d'utilisateurs
+
+Tous les outils que j’utilise possèdent une communauté importante et active comme R dont la communauté l’améliore constamment en proposant des packages. La communauté de Zotero, GitHub, ChatGPT est aussi internationale. À plus petite échelle, Statistique Canada, Sofia et LeapSpace, mais ils possèdent une base tout aussi importante. Ce dernier est dans cette catégorie, car il est nouveau sur le marché. Sa communauté est grandissante, plus le temps passe. Ces outils sont plus rassurants à utiliser, car les questionnements qu’on peut avoir ont sûrement déjà été répondus. 
+
+## Popularité dans la discipline
+
+Les outils utilisés sont dans la discipline des sciences sociales. Les outils mis de l’avant en sciences sociales comportent entre autres R et Zotero. Ces derniers sont très utiles pour la visualisation de données et pour l’organisation des sources. Ils sont très pertinents à apprendre et pourront être utilisés dans le futur lorsque je vais être face à une base de données dont je désire visualiser. 
+
+C’est aussi pour respecter les valeurs comme la transparence que j’ai mentionné à plusieurs reprises les limites de cette petite recherche. Effectivement, il est important de les mentionner afin d’éviter d’induire en erreur les lecteurs. Une piste pour continuer ce travail serait d’analyser tous les facteurs touchant l’intégration de la personne immigrante au marché qui peuvent influencer. Souvent la popularité vient aussi avec la compatibilité avec les outils. Dans l’ensemble, tous les outils sont compatibles avec d’autres par exemple R qui peut être exécuté autant dans Positron que dans RStudio.
+
+
+## Compatibilité entre les outils
+
+Les outils sont compatibles entre eux et répondre bien. Toutefois, Zotero a parfois de la difficulté à enregistrer certains articles directement dans le logiciel. Cela a été le cas avec l'ensemble de mes articles trouvé dans Sofia pour ce projet. Les quelques fois que je l'ai utilisé, cela fonctionnait très bien. Il pourrait s'agir d'une limite de compatibilité de Zotero avec l'outil Sofia.
+
+## Transparence et réplicabilité
+
+Dans l’ensemble de ce projet, j’ai mis de l’avant l’importance de la transparence et de la réplicabilité. Pour ce faire, j’ai choisi des outils qui respectent cette philosophie importante. Ces valeurs sont la cause de ces explications détaillées et de la disponibilité de mon code. 
+
+## Adaptabilité et flexibilité
+
+Dans les outils choisis, la majorité est flexible et s’adapte bien. 
+
+## Discussion finale
+
+Ce petit projet m’a permis d’utiliser un outil que je n’avais jamais utilisé auparavant, soit R Markdown. Tout au long du travail, j’ai détaillé les étapes de mon cheminement afin d’être le plus transparente dans ma démarche par exemple lorsque je mentionne l’utilisation de ChatGPT lors de difficulté. Encore une fois, les données dans ce projet possèdent d’énormes limites. Toutefois, il est quand même possible de voir une différence entre les immigrants et non-immigrants. La plus grande différence est entre les hommes non immigrants et les femmes immigrantes. Ces données étaient somme toute prévisibles selon la littérature.
+
+Quelques difficultés dans l'exécution finale du travail ont eu lieu, notamment avec l'utilisation de Zotero qui a poussé à l'utilisation de ChatGPT pour la production de la bibliographie que j'ai par la suite vérifié. ChatGPT a été aussi solicité pour la mise en forme du Markdown. 
+
+
+# Bibliographie {-}
+
+Drolet, M., & Mardare Amini, M. (2023). *Perspective intersectionnelle sur l’écart salarial entre les genres au Canada* (no 45-20-0002 au catalogue). Statistique Canada. https://www150.statcan.gc.ca/n1/fr/catalogue/452000022023002
+
+Elrick, J., & Lightman, N. (2016). Sorting or shaping? The gendered economic outcomes of immigration policy in Canada. *International Migration Review, 50*(2), 352–384. https://doi.org/10.1111/imre.12110
+
+Lacroix, J., Gagnon, A., et Lortie, V. (2017). À l’intersection du genre et de l’origine nationale : quels sont les parcours professionnels des immigrants sélectionnés au Québec ? *Population, 72*(3), 435–462. https://doi.org/10.3917/popu.1703.0435
+
+Reitz, J. G. (2001). Utilisation des compétences des immigrants sur le marché du travail au Canada : répercussions de la recherche sur le capital humain. *Journal of International Migration and Integration, 2*(3), 379–415. https://link-springer-com.acces.bibl.ulaval.ca/content/pdf/10.1007/s12134-001-1004-1.pdf
+
+Statistique Canada. (2023). *Statut d’immigrant et période d’immigration selon le revenu et le plus haut niveau de scolarité : Canada, provinces et territoires, régions métropolitaines de recensement et agglomérations de recensement y compris les parties* (tableau 98-10-0313-01) [Jeu de données]. https://doi.org/10.25318/9810031301-fra
+
+
+
+
+
+
+
+
